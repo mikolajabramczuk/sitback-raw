@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surowy montaż</title>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/sitback/recorder/tests/studio-harness.css">
+<style>.bar .src{color:#6C6861}.bar a{color:inherit}</style>
+</head>
+<body>
+<div class="app">
+ <div class="bar">
+  <strong id="title">Surowy montaż (silnik SitBack v2, lokalnie)</strong>
+  <button data-s="decisions">Montaż</button>
+  <button data-s="final">Gotowy film</button>
+  <span class="src" id="chap"></span>
+  <span class="st" id="st"></span>
+ </div>
+ <main><div id="host"></div></main>
+</div>
+<button id="edit-export" hidden></button><a id="download" hidden></a><span id="export-status" hidden></span>
+<script type="module" src="studio.js"></script>
+</body></html>
